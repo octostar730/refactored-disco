@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Loading...</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #09000d;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    color: #fff;
+}
+
+.loader-container {
+    text-align: center;
+    padding: 30px;
+}
+
+.loader {
+    width: 90px;
+    height: 90px;
+    border: 4px solid rgba(255, 0, 170, 0.15);
+    border-top: 4px solid #ff00c8;
+    border-right: 4px solid #ff4de1;
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    animation: spin 1s linear infinite;
+    box-shadow: 0 0 15px #ff00c8,
+                0 0 30px rgba(255, 0, 200, 0.4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loader img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 50%;
+    animation: spin 1s linear infinite reverse;
+    filter: drop-shadow(0 0 8px #ff00c8);
+}
+
+h2 {
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #ff4de1;
+    text-shadow: 0 0 8px #ff00c8,
+                 0 0 20px #ff00c8;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 14px;
+    color: #e7b5df;
+    margin-bottom: 25px;
+}
+
+.progress-box {
+    width: 240px;
+    height: 7px;
+    background: #291025;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(255, 0, 200, 0.3);
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff00a8, #ff66e5, #fff);
+    border-radius: 20px;
+    box-shadow: 0 0 15px #ff00c8;
+    animation: progress 3s linear forwards;
+}
+
+.countdown {
+    margin-top: 20px;
+    color: #ff66df;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes progress {
+    to { width: 100%; }
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: #ff00c8;
+    filter: blur(150px);
+    opacity: 0.15;
+    z-index: -1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="loader-container">
+    <div class="loader">
+    <img src="https://aiaicantik.pages.dev/favicon.png" alt="Loading">
+</div>
+
+    <h2>PLEASE WAIT</h2>
+    <p>Mohon tunggu, Anda sedang dialihkan...</p>
+
+    <div class="progress-box">
+        <div class="progress-bar"></div>
+    </div>
+
+    <div class="countdown">
+        Redirect dalam <span id="timer">3</span> detik
+    </div>
+</div>
+
+<script>
+const targetURL = "https://jual.nanas5000.org";
+let seconds = 3;
+
+const timer = document.getElementById("timer");
+
+const countdown = setInterval(() => {
+    seconds--;
+    timer.textContent = seconds;
+
+    if (seconds <= 0) {
+        clearInterval(countdown);
+        window.location.replace(targetURL);
+    }
+}, 1000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>403 Forbidden - SATSET138</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#080b14">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+      overflow: hidden;
+      background: #080b14;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .glow {
+      position: fixed;
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: .2;
+      pointer-events: none;
+    }
+
+    .glow-red {
+      background: #e11d48;
+      top: -150px;
+      left: -130px;
+    }
+
+    .glow-blue {
+      background: #2563eb;
+      bottom: -160px;
+      right: -130px;
+    }
+
+    .error-container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 600px;
+      padding: 55px 35px;
+      text-align: center;
+      background: linear-gradient(
+        145deg,
+        rgba(23, 29, 47, .96),
+        rgba(12, 16, 29, .97)
+      );
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 22px;
+      box-shadow: 0 25px 80px rgba(0,0,0,.4);
+    }
+
+    .brand {
+      font-size: 21px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      margin-bottom: 38px;
+    }
+
+    .brand span {
+      color: #ef334f;
+    }
+
+    .error-code {
+      font-size: clamp(85px, 20vw, 145px);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -8px;
+      background: linear-gradient(100deg, #ef334f, #3978ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: none;
+    }
+
+    .error-label {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 7px 16px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #ff7085;
+      background: rgba(225,29,72,.1);
+      border: 1px solid rgba(225,29,72,.25);
+      border-radius: 30px;
+    }
+
+    h1 {
+      font-size: 25px;
+      margin: 23px 0 12px;
+    }
+
+    .description {
+      max-width: 420px;
+      margin: 0 auto;
+      color: #9ca8c2;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .divider {
+      width: 55px;
+      height: 3px;
+      margin: 28px auto;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #ef334f, #3978ff);
+    }
+
+    .home-btn {
+      display: inline-block;
+      padding: 14px 28px;
+      margin-top: 5px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      text-decoration: none;
+      border-radius: 9px;
+      background: linear-gradient(100deg, #d91e43, #245de0);
+      box-shadow: 0 8px 25px rgba(217,30,67,.2);
+      transition: all .3s ease;
+    }
+
+    .home-btn:hover {
+      background: linear-gradient(100deg, #245de0, #d91e43);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(36,93,224,.35);
+      filter: brightness(1.15);
+    }
+
+    .footer-note {
+      margin-top: 35px;
+      color: #65718b;
+      font-size: 11px;
+    }
+
+    @media(max-width:480px) {
+      .error-container {
+        padding: 42px 22px;
+        border-radius: 17px;
+      }
+
+      .brand {
+        margin-bottom: 32px;
+      }
+
+      h1 {
+        font-size: 21px;
+      }
+
+      .description {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="glow glow-red"></div>
+  <div class="glow glow-blue"></div>
+
+  <main class="error-container">
+
+    <div class="brand">
+      SATSET<span>138</span>
+    </div>
+
+    <div class="error-code">403</div>
+
+    <div class="error-label">
+      ACCESS FORBIDDEN
+    </div>
+
+    <h1>Akses Tidak Diizinkan</h1>
+
+    <p class="description">
+      Maaf, Anda tidak memiliki izin untuk mengakses halaman ini.
+      Halaman mungkin dibatasi oleh pengaturan keamanan server
+      atau hak akses tertentu.
+    </p>
+
+    <div class="divider"></div>
+
+    <a href="/" class="home-btn">
+      KEMBALI KE HALAMAN UTAMA
+    </a>
+
+    <div class="footer-note">
+      HTTP ERROR 403 &bull; SATSET138
+    </div>
+
+  </main>
+
+</body>
+</html>
